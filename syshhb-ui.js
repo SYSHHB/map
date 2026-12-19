@@ -225,6 +225,10 @@
       if (!bt) { bt = document.createElement("span"); bt.className = "bt"; br.appendChild(bt); }
       bt.innerHTML = "<b>SYSHHB IT</b><small>" + (app === "ipad" ? "iPad Leasing" : "Helpdesk") + "</small>";
     }
+    if (app === "ipad") {
+      var items = document.querySelectorAll("nav.nav>button>span:first-child:not(.u-ic)");
+      for (var i = 0; i < items.length; i++) items[i].className = "u-ic";
+    }
     var hd = document.querySelector(".pghd");
     if (hd && app === "ipad" && !hd.querySelector(".ph-clock")) {
       var c = document.createElement("div"); c.className = "ph-clock";
