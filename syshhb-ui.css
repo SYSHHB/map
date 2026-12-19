@@ -453,7 +453,7 @@ html:root:root:root body aside.hero .actions .btn.active::before{filter:none !im
 }
 
 /* ---------- 22. LOADING SCREEN (same on every site) ---------- */
-html:root:root:root :is(#splash,#uSplash){position:fixed !important;inset:0 !important;z-index:2147483000 !important;display:grid !important;place-items:center !important;transition:opacity .35s ease,visibility .35s ease}
+html:root:root:root :is(#splash,#uSplash){position:fixed !important;inset:0 !important;z-index:2147483000 !important;place-items:center !important;transition:opacity .35s ease,visibility .35s ease}
 html:root:root:root :is(#splash,#uSplash):is(.u-out,.hide,.done,.hidden,.gone){opacity:0 !important;visibility:hidden !important;pointer-events:none}
 html:root:root:root :is(#splash,#uSplash) .sp-in{display:flex !important;flex-direction:column !important;align-items:center !important;text-align:center;gap:0 !important;padding:24px;max-width:360px;width:100%}
 html:root:root:root :is(#splash,#uSplash) .sp-logo{position:relative;width:84px !important;height:84px !important;border-radius:50% !important;overflow:hidden;display:grid;place-items:center;margin:0 0 18px !important;padding:0 !important}
@@ -527,3 +527,5 @@ html:root:root:root body #wrap .page>.crumb{display:none !important}
 html:root:root:root body #wrap nav.nav .u-ic{display:inline-block;width:20px;text-align:center;margin-right:8px;filter:grayscale(1);opacity:.75;font-style:normal}
 html:root:root:root body #wrap nav.nav>button.on .u-ic{opacity:1}
 }
+html:root:root:root #uSplash{display:grid !important}
+html:root:root:root #login:not(.loading) #splash{display:none !important}
