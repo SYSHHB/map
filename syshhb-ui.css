@@ -388,8 +388,8 @@ html:root:root:root body #gate.auth .ml-card.auth-card .ml-secure{margin:14px 0 
 html:root:root:root body #gate.auth .ml-card.auth-card label{display:block;margin:0 0 6px}
 }
 @media screen{
-html:root:root:root body #gate .ml-crest{overflow:hidden !important;border-radius:50% !important;background:#fff !important;padding:0 !important}
-html:root:root:root body #gate .ml-crest img{width:100% !important;height:100% !important;object-fit:contain !important;border-radius:50% !important;margin:0 !important;position:static !important;transform:none !important;border:0 !important}
+html:root body :is(#login,#msLogin,#authOverlay,#gate):is(#login,#msLogin,#authOverlay,#gate) .ml-crest{overflow:hidden !important;border-radius:50% !important;background:#fff !important;padding:0 !important}
+html:root body :is(#login,#msLogin,#authOverlay,#gate):is(#login,#msLogin,#authOverlay,#gate) .ml-crest img{width:100% !important;height:100% !important;object-fit:contain !important;border-radius:50% !important;margin:0 !important;position:static !important;transform:none !important;border:0 !important}
 html:root:root:root body #gate.auth .ml-card.auth-card :is(.fld,.field,.row){margin-bottom:12px}
 }
 
@@ -529,3 +529,17 @@ html:root:root:root body #wrap nav.nav>button.on .u-ic{opacity:1}
 }
 html:root:root:root #uSplash{display:grid !important}
 html:root:root:root #login:not(.loading) #splash{display:none !important}
+/* ---------- 25. mobile: bottom bar must never cover content or buttons ---------- */
+@media screen and (max-width:860px){
+html:root:root:root body nav.bnav,html:root:root:root body .tabs,html[data-app="helpdesk"] body nav.nav{z-index:24 !important}
+html[data-app="helpdesk"] body,html[data-app="ipad"] body{padding-bottom:calc(104px + env(safe-area-inset-bottom,0px)) !important}
+html[data-app="helpdesk"] body .actbar{bottom:calc(98px + env(safe-area-inset-bottom,0px)) !important}
+html[data-app="helpdesk"] body .idlewarn{bottom:calc(104px + env(safe-area-inset-bottom,0px)) !important}
+html[data-app="helpdesk"] body .fab,html[data-app="helpdesk"] body #fabNew{bottom:calc(98px + env(safe-area-inset-bottom,0px)) !important}
+html[data-app="ipad"] body:has(#modal .bg) .tabs,html[data-app="ipad"] body:has(#modal .bg) nav.nav{visibility:hidden !important}
+html[data-app="ipad"] body #modal .bg{z-index:60 !important}
+html[data-app="ipad"] body #modal .box{max-height:86dvh !important;padding-bottom:calc(22px + env(safe-area-inset-bottom,0px)) !important}
+html:root:root:root body .tabs>button{min-height:52px !important}
+html[data-app="ipad"] body .tabs>button>span:first-child{filter:grayscale(1);opacity:.8;font-size:20px !important}
+html[data-app="ipad"] body .tabs>button.on>span:first-child{filter:none;opacity:1}
+}
