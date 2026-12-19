@@ -1,7 +1,8 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-app="map">
 <head>
 <meta charset="utf-8">
+<script src="syshhb-ui.js?v=1"></script>
 <script>(function(){try{var t=localStorage.getItem("syshhb_theme");if(!t)t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t}catch(e){}})()</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>SYSHHB Map</title>
@@ -1134,6 +1135,7 @@ body.nav-open{overflow:hidden}
 .hero #btnOut::before{background:#CBD5E1!important}
 
 </style>
+<link rel="stylesheet" href="syshhb-ui.css?v=1">
 </head>
 <body>
 <div class="nav-backdrop" id="navBackdrop" onclick="document.body.classList.remove('nav-open')"></div>
